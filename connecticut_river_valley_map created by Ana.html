@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_60551ccf62f8d51db47836d321cbca92 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_60551ccf62f8d51db47836d321cbca92" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_60551ccf62f8d51db47836d321cbca92 = L.map(
+                "map_60551ccf62f8d51db47836d321cbca92",
+                {
+                    center: [43.3, -72.3],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 8,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_66ff860324b0caa778e29dd704d2b021 = L.tileLayer(
+                "https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"http://cartodb.com/attributions\"\u003eCartoDB\u003c/a\u003e, CartoDB \u003ca href =\"http://cartodb.com/attributions\"\u003eattributions\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var marker_4bf3eaf6ec7e0f22e9b1e7b160e25f8b = L.marker(
+                [43.4115, -71.9766],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_dddfe3454a8271f969bdb090fe25a439 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_4bf3eaf6ec7e0f22e9b1e7b160e25f8b.setIcon(icon_dddfe3454a8271f969bdb090fe25a439);
+        
+    
+        var popup_4e6f5b469ad027cadcf5145074203c0e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_aef420a38f9548af2fb6ed0e9cf9d6d5 = $(`<div id="html_aef420a38f9548af2fb6ed0e9cf9d6d5" style="width: 100.0%; height: 100.0%;">Cathy Millican - Last Seen/Found (Oct 24, 1978)</div>`)[0];
+            popup_4e6f5b469ad027cadcf5145074203c0e.setContent(html_aef420a38f9548af2fb6ed0e9cf9d6d5);
+        
+
+        marker_4bf3eaf6ec7e0f22e9b1e7b160e25f8b.bindPopup(popup_4e6f5b469ad027cadcf5145074203c0e)
+        ;
+
+        
+    
+    
+            marker_4bf3eaf6ec7e0f22e9b1e7b160e25f8b.bindTooltip(
+                `<div>
+                     Cathy Millican - Last Seen/Found
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e4e38ea5772ff1675f6b187053694405 = L.marker(
+                [42.8685, -72.5572],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_2f04c41945c052053db1966f53914104 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_e4e38ea5772ff1675f6b187053694405.setIcon(icon_2f04c41945c052053db1966f53914104);
+        
+    
+        var popup_e5ae01bf733ed0c5641888f0070e90d8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ee0ff0e1544839d546cbf8f041b07b9e = $(`<div id="html_ee0ff0e1544839d546cbf8f041b07b9e" style="width: 100.0%; height: 100.0%;">Mary Critchley - Last Seen (Jul 25, 1981)</div>`)[0];
+            popup_e5ae01bf733ed0c5641888f0070e90d8.setContent(html_ee0ff0e1544839d546cbf8f041b07b9e);
+        
+
+        marker_e4e38ea5772ff1675f6b187053694405.bindPopup(popup_e5ae01bf733ed0c5641888f0070e90d8)
+        ;
+
+        
+    
+    
+            marker_e4e38ea5772ff1675f6b187053694405.bindTooltip(
+                `<div>
+                     Mary Critchley - Last Seen
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_60f15d4fa5521b1d9670433d4a6dff34 = L.marker(
+                [43.3368, -72.2945],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_36bcfe458c3e6b77c711773d5efb1467 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_60f15d4fa5521b1d9670433d4a6dff34.setIcon(icon_36bcfe458c3e6b77c711773d5efb1467);
+        
+    
+        var popup_62ff7071578b1c8b1e7baeb7604fc266 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_357868cd87ecce742d0b33ff63e55a4e = $(`<div id="html_357868cd87ecce742d0b33ff63e55a4e" style="width: 100.0%; height: 100.0%;">Mary Critchley - Body Found (Aug 9, 1981)</div>`)[0];
+            popup_62ff7071578b1c8b1e7baeb7604fc266.setContent(html_357868cd87ecce742d0b33ff63e55a4e);
+        
+
+        marker_60f15d4fa5521b1d9670433d4a6dff34.bindPopup(popup_62ff7071578b1c8b1e7baeb7604fc266)
+        ;
+
+        
+    
+    
+            marker_60f15d4fa5521b1d9670433d4a6dff34.bindTooltip(
+                `<div>
+                     Mary Critchley - Body Found
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f6e1af586dca59cc61b68cd192e330ec = L.marker(
+                [43.3703, -72.3776],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_0d5f7530a8188dce5abe057a8ce3bbc8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_f6e1af586dca59cc61b68cd192e330ec.setIcon(icon_0d5f7530a8188dce5abe057a8ce3bbc8);
+        
+    
+        var popup_c81e4e2547044f9f214f1ad5f8bc56a8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2e9778bae1e88087e2e28751bdbf0bea = $(`<div id="html_2e9778bae1e88087e2e28751bdbf0bea" style="width: 100.0%; height: 100.0%;">Bernice Courtemanche - Last Seen (May 30, 1984)</div>`)[0];
+            popup_c81e4e2547044f9f214f1ad5f8bc56a8.setContent(html_2e9778bae1e88087e2e28751bdbf0bea);
+        
+
+        marker_f6e1af586dca59cc61b68cd192e330ec.bindPopup(popup_c81e4e2547044f9f214f1ad5f8bc56a8)
+        ;
+
+        
+    
+    
+            marker_f6e1af586dca59cc61b68cd192e330ec.bindTooltip(
+                `<div>
+                     Bernice Courtemanche - Last Seen
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9a572989988ebf388b19ec6ec422d319 = L.marker(
+                [43.3651, -72.2108],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_cfe10a3780fa1de01ba3534a24f5f6c4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_9a572989988ebf388b19ec6ec422d319.setIcon(icon_cfe10a3780fa1de01ba3534a24f5f6c4);
+        
+    
+        var popup_c549f176c9df36a6856537b02675b219 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a9b08cc8120219bcc037272d54635bcc = $(`<div id="html_a9b08cc8120219bcc037272d54635bcc" style="width: 100.0%; height: 100.0%;">Bernice Courtemanche - Body Found (Apr 19, 1986)</div>`)[0];
+            popup_c549f176c9df36a6856537b02675b219.setContent(html_a9b08cc8120219bcc037272d54635bcc);
+        
+
+        marker_9a572989988ebf388b19ec6ec422d319.bindPopup(popup_c549f176c9df36a6856537b02675b219)
+        ;
+
+        
+    
+    
+            marker_9a572989988ebf388b19ec6ec422d319.bindTooltip(
+                `<div>
+                     Bernice Courtemanche - Body Found
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b0dc3336ae6f1a9fad6e7c538ef905db = L.marker(
+                [43.372, -72.3362],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_c2455c95c9d38a5b03a250fc546b532a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_b0dc3336ae6f1a9fad6e7c538ef905db.setIcon(icon_c2455c95c9d38a5b03a250fc546b532a);
+        
+    
+        var popup_b52e59546c72a25eef44a69473bc83fe = L.popup({"maxWidth": "100%"});
+
+        
+            var html_00fb7ecaa03c7d551febeea84a8549fd = $(`<div id="html_00fb7ecaa03c7d551febeea84a8549fd" style="width: 100.0%; height: 100.0%;">Ellen Fried - Last Seen (Jul 22, 1984)</div>`)[0];
+            popup_b52e59546c72a25eef44a69473bc83fe.setContent(html_00fb7ecaa03c7d551febeea84a8549fd);
+        
+
+        marker_b0dc3336ae6f1a9fad6e7c538ef905db.bindPopup(popup_b52e59546c72a25eef44a69473bc83fe)
+        ;
+
+        
+    
+    
+            marker_b0dc3336ae6f1a9fad6e7c538ef905db.bindTooltip(
+                `<div>
+                     Ellen Fried - Last Seen
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5f0efdc2d1738077037871d1396fe6eb = L.marker(
+                [43.3605, -72.2075],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_eadc07dda12ed1b8ffd30fb2a7a007d4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_5f0efdc2d1738077037871d1396fe6eb.setIcon(icon_eadc07dda12ed1b8ffd30fb2a7a007d4);
+        
+    
+        var popup_ffb9b82c2b73e1cae6a8123ec565848a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2027a05a9c7be62116797bddf0ed36bc = $(`<div id="html_2027a05a9c7be62116797bddf0ed36bc" style="width: 100.0%; height: 100.0%;">Ellen Fried - Body Found (Sept 19, 1985)</div>`)[0];
+            popup_ffb9b82c2b73e1cae6a8123ec565848a.setContent(html_2027a05a9c7be62116797bddf0ed36bc);
+        
+
+        marker_5f0efdc2d1738077037871d1396fe6eb.bindPopup(popup_ffb9b82c2b73e1cae6a8123ec565848a)
+        ;
+
+        
+    
+    
+            marker_5f0efdc2d1738077037871d1396fe6eb.bindTooltip(
+                `<div>
+                     Ellen Fried - Body Found
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7f28a70a5ed86f7f1005ff1637ccc0c0 = L.marker(
+                [43.325, -72.3621],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_9b75149a3213f9973e253f019ea0a090 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_7f28a70a5ed86f7f1005ff1637ccc0c0.setIcon(icon_9b75149a3213f9973e253f019ea0a090);
+        
+    
+        var popup_768bb99118a5664a351069c2acb58333 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f3826e7a9be0362938b1cdd0e77b67c1 = $(`<div id="html_f3826e7a9be0362938b1cdd0e77b67c1" style="width: 100.0%; height: 100.0%;">Eva Morse - Last Seen (Jul 10, 1985)</div>`)[0];
+            popup_768bb99118a5664a351069c2acb58333.setContent(html_f3826e7a9be0362938b1cdd0e77b67c1);
+        
+
+        marker_7f28a70a5ed86f7f1005ff1637ccc0c0.bindPopup(popup_768bb99118a5664a351069c2acb58333)
+        ;
+
+        
+    
+    
+            marker_7f28a70a5ed86f7f1005ff1637ccc0c0.bindTooltip(
+                `<div>
+                     Eva Morse - Last Seen
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_881295f6219abbbf4c11b0e62d169834 = L.marker(
+                [43.336, -72.294],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_33a9904b4c64d6822055c4e2fdee132f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_881295f6219abbbf4c11b0e62d169834.setIcon(icon_33a9904b4c64d6822055c4e2fdee132f);
+        
+    
+        var popup_93fd6600a2c33a78f72e2c9430d5d6a2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8d8e9cf7efe65b23f45160a323af3221 = $(`<div id="html_8d8e9cf7efe65b23f45160a323af3221" style="width: 100.0%; height: 100.0%;">Eva Morse - Body Found (Apr 25, 1986)</div>`)[0];
+            popup_93fd6600a2c33a78f72e2c9430d5d6a2.setContent(html_8d8e9cf7efe65b23f45160a323af3221);
+        
+
+        marker_881295f6219abbbf4c11b0e62d169834.bindPopup(popup_93fd6600a2c33a78f72e2c9430d5d6a2)
+        ;
+
+        
+    
+    
+            marker_881295f6219abbbf4c11b0e62d169834.bindTooltip(
+                `<div>
+                     Eva Morse - Body Found
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_37e08350d37cd4836f56f03ea487bcdf = L.marker(
+                [43.1448, -72.4937],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_06d72f9f9ede476f54848e83fba0b686 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_37e08350d37cd4836f56f03ea487bcdf.setIcon(icon_06d72f9f9ede476f54848e83fba0b686);
+        
+    
+        var popup_95f68de9f154d5b999b83a82baeebed2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9acedc55878e5d57b977c6e6857013a2 = $(`<div id="html_9acedc55878e5d57b977c6e6857013a2" style="width: 100.0%; height: 100.0%;">Lynda Moore - Attack/Body Found (Apr 15, 1986)</div>`)[0];
+            popup_95f68de9f154d5b999b83a82baeebed2.setContent(html_9acedc55878e5d57b977c6e6857013a2);
+        
+
+        marker_37e08350d37cd4836f56f03ea487bcdf.bindPopup(popup_95f68de9f154d5b999b83a82baeebed2)
+        ;
+
+        
+    
+    
+            marker_37e08350d37cd4836f56f03ea487bcdf.bindTooltip(
+                `<div>
+                     Lynda Moore - Attack/Body Found
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4f498fffe08c1dcc8f395bea1d12f70d = L.marker(
+                [43.66, -72.31],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_023fc2d678bbbf0c2525476f39876eba = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_4f498fffe08c1dcc8f395bea1d12f70d.setIcon(icon_023fc2d678bbbf0c2525476f39876eba);
+        
+    
+        var popup_be5f34141282ba9f0841ca57f1ea84d4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9733322789434abd68b2ba5d6da3e215 = $(`<div id="html_9733322789434abd68b2ba5d6da3e215" style="width: 100.0%; height: 100.0%;">Barbara Agnew - Last Seen (Jan 10, 1987)</div>`)[0];
+            popup_be5f34141282ba9f0841ca57f1ea84d4.setContent(html_9733322789434abd68b2ba5d6da3e215);
+        
+
+        marker_4f498fffe08c1dcc8f395bea1d12f70d.bindPopup(popup_be5f34141282ba9f0841ca57f1ea84d4)
+        ;
+
+        
+    
+    
+            marker_4f498fffe08c1dcc8f395bea1d12f70d.bindTooltip(
+                `<div>
+                     Barbara Agnew - Last Seen
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_02eee8164f08fd448992edd85da854dc = L.marker(
+                [43.5836, -72.3748],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_ee5d263b23df1103fb32a297c4811bd3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_02eee8164f08fd448992edd85da854dc.setIcon(icon_ee5d263b23df1103fb32a297c4811bd3);
+        
+    
+        var popup_bfbc6da33fbe8df874da1176010e892f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1f3aa56a7e4da8402acbbb70a3865925 = $(`<div id="html_1f3aa56a7e4da8402acbbb70a3865925" style="width: 100.0%; height: 100.0%;">Barbara Agnew - Body Found (Mar 28, 1987)</div>`)[0];
+            popup_bfbc6da33fbe8df874da1176010e892f.setContent(html_1f3aa56a7e4da8402acbbb70a3865925);
+        
+
+        marker_02eee8164f08fd448992edd85da854dc.bindPopup(popup_bfbc6da33fbe8df874da1176010e892f)
+        ;
+
+        
+    
+    
+            marker_02eee8164f08fd448992edd85da854dc.bindTooltip(
+                `<div>
+                     Barbara Agnew - Body Found
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8c69e191f4dc96eccc4bd0d88451c4bf = L.marker(
+                [42.8701, -72.2906],
+                {}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+    
+            var icon_8b39d1285b0f926762bae96313899c56 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_8c69e191f4dc96eccc4bd0d88451c4bf.setIcon(icon_8b39d1285b0f926762bae96313899c56);
+        
+    
+        var popup_d40b71b87960a750c3e2ea4f7acd4dad = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b4190851868cbf72b8bba22d778dede0 = $(`<div id="html_b4190851868cbf72b8bba22d778dede0" style="width: 100.0%; height: 100.0%;">Jane Boroski - Survivor Attack (Aug 6, 1988)</div>`)[0];
+            popup_d40b71b87960a750c3e2ea4f7acd4dad.setContent(html_b4190851868cbf72b8bba22d778dede0);
+        
+
+        marker_8c69e191f4dc96eccc4bd0d88451c4bf.bindPopup(popup_d40b71b87960a750c3e2ea4f7acd4dad)
+        ;
+
+        
+    
+    
+            marker_8c69e191f4dc96eccc4bd0d88451c4bf.bindTooltip(
+                `<div>
+                     Jane Boroski - Survivor Attack
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_43c9b0293f64446a04df5caad2a6300f = L.polyline(
+                [[43.4115, -71.9766], [42.8685, -72.5572], [43.3368, -72.2945], [43.3703, -72.3776], [43.3651, -72.2108], [43.372, -72.3362], [43.3605, -72.2075], [43.325, -72.3621], [43.336, -72.294], [43.1448, -72.4937], [43.66, -72.31], [43.5836, -72.3748], [42.8701, -72.2906]],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "purple", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_60551ccf62f8d51db47836d321cbca92);
+        
+</script>
+</html>
